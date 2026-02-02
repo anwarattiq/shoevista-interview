@@ -77,7 +77,7 @@ export const Brands = () => {
               alt={elem.name}
               className="w-full h-full object-cover"
             />
-            <button
+          <button
               onClick={() => navigate(elem.to)}
               className="absolute inset-0 flex items-center justify-center
                              bg-gray-800 text-white opacity-0 hover:opacity-80 transition-opacity duration-200"
